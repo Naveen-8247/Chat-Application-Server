@@ -8,13 +8,13 @@ const {
 } = require('./mockData');
 
 const app = express();
-// FIX 1: Use the environment port provided by Render, fallback to 5000 for local development
+
 const PORT = process.env.PORT || 5000;
 
-// FIX 2: Explicitly allow the Vercel frontend domain
+
 const allowedOrigins = [
   'http://localhost:3000',
-  'https://chat-application-client-side.vercel.app', // Your Vercel URL
+  'https://chat-application-client-side.vercel.app', 
   'https://chat-application-server-fggy.onrender.com'
 ];
 
